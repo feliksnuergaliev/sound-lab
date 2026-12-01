@@ -27,3 +27,5 @@ plt.ylabel("Код АЦП")
 plt.legend()
 plt.grid()
 plt.show()
+
+plt.savefig(dataPath + name + "_plot")
